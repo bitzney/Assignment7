@@ -2,7 +2,14 @@
         color: white;
         background-color: black;
         height: 35px;
+        padding-top: 2px;
+      }
+      #frstnavbar1{
+        margin-left: 90px;
+        font-size: 15px;
       }
       .frstnavbar2{
         float: right;
+        margin-right: 155px;
+        font-size: 23px;
       }
