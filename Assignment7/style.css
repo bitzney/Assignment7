@@ -7,9 +7,46 @@
       #frstnavbar1{
         margin-left: 90px;
         font-size: 15px;
+        font-style: italic;
       }
       .frstnavbar2{
         float: right;
         margin-right: 155px;
         font-size: 23px;
+      }
+      .read-more-btn{
+        display: inline-block;
+        color: white;
+        text-decoration: none;
+        background-color: rgba(104, 222, 255, 0.6);
+        height: 45px;
+        width: 130px;
+        padding-top: 10px;
+        border-radius: 10px;
+        font-weight: bold;
+      }
+      .buy-now-btn{
+        display: inline-block;
+        color: white;
+        text-decoration: none;
+        background-color: rgba(45, 250, 55, 0.6);
+        height: 45px;
+        width: 130px;
+        padding-top: 10px;
+        border-radius: 10px;
+        font-weight: bold;
+      }
+      .lms-title{
+        font-size: 45px;
+        color: white;
+        font-weight: bold;
+      }
+      .lms-text{
+        font-style: italic;
+        color: white;
+      }
+      body{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url("img/lms-picture.jpg");
+        background-size: contain;
+        background-position: center;
       }
